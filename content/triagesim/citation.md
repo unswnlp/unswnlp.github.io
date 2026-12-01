@@ -5,24 +5,43 @@ docSite: "triagesim"
 ---
 
 <h1 id="citation">Citation<a class="headerlink" href="#citation" title="Permanent link">¶</a></h1>
-<p>If you use TriageSim in your research, please cite the accompanying paper.</p>
+<p>If you use TriageSim in your research, please cite the accompanying paper, published at Interspeech 2026.</p>
 <h2 id="bibtex">BibTeX<a class="headerlink" href="#bibtex" title="Permanent link">¶</a></h2>
-<div class="language-bibtex highlight"><pre><span></span><code><span id="__span-0-1"><a href="#__codelineno-0-1" id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="nc">@misc</span><span class="p">{</span><span class="nl">srirag2026triagesimconversationalemergencytriage</span><span class="p">,</span>
-</span><span id="__span-0-2"><a href="#__codelineno-0-2" id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="w">      </span><span class="na">title</span><span class="p">=</span><span class="s">{TriageSim: A Conversational Emergency Triage Simulation Framework from Structured Electronic Health Records}</span><span class="p">,</span>
-</span><span id="__span-0-3"><a href="#__codelineno-0-3" id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="w">      </span><span class="na">author</span><span class="p">=</span><span class="s">{Dipankar Srirag and Quoc Dung Nguyen and Aditya Joshi and Padmanesan Narasimhan and Salil Kanhere}</span><span class="p">,</span>
-</span><span id="__span-0-4"><a href="#__codelineno-0-4" id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="w">      </span><span class="na">year</span><span class="p">=</span><span class="s">{2026}</span><span class="p">,</span>
-</span><span id="__span-0-5"><a href="#__codelineno-0-5" id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="w">      </span><span class="na">eprint</span><span class="p">=</span><span class="s">{2603.10035}</span><span class="p">,</span>
-</span><span id="__span-0-6"><a href="#__codelineno-0-6" id="__codelineno-0-6" name="__codelineno-0-6"></a><span class="w">      </span><span class="na">archivePrefix</span><span class="p">=</span><span class="s">{arXiv}</span><span class="p">,</span>
-</span><span id="__span-0-7"><a href="#__codelineno-0-7" id="__codelineno-0-7" name="__codelineno-0-7"></a><span class="w">      </span><span class="na">primaryClass</span><span class="p">=</span><span class="s">{cs.CL}</span><span class="p">,</span>
-</span><span id="__span-0-8"><a href="#__codelineno-0-8" id="__codelineno-0-8" name="__codelineno-0-8"></a><span class="w">      </span><span class="na">url</span><span class="p">=</span><span class="s">{https://arxiv.org/abs/2603.10035}</span><span class="p">,</span>
-</span><span id="__span-0-9"><a href="#__codelineno-0-9" id="__codelineno-0-9" name="__codelineno-0-9"></a><span class="p">}</span>
-</span></code></pre></div>
+<div class="language-bibtex highlight"><pre><span></span><code>@inproceedings{srirag26_interspeech,
+  title     = {{TriageSim: A Conversational Emergency Triage Simulation Framework from Structured Electronic Health Records}},
+  author    = {Dipankar Srirag and Quoc Dung Nguyen and Aditya Joshi and Padmanesan Narasimhan and Salil Kanhere},
+  year      = {2026},
+  booktitle = {{Interspeech 2026}},
+  pages     = {1997--2001},
+  doi       = {10.21437/Interspeech.2026-819},
+  issn      = {2958-1796},
+}
+</code></pre></div>
 <h2 id="paper">Paper<a class="headerlink" href="#paper" title="Permanent link">¶</a></h2>
 <p><strong>TriageSim: A Conversational Emergency Triage Simulation Framework from
 Structured Electronic Health Records</strong></p>
 <p>Dipankar Srirag, Quoc Dung Nguyen, Aditya Joshi, Padmanesan Narasimhan,
 Salil Kanhere</p>
-<p><a class="md-button" href="https://arxiv.org/abs/2603.10035"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13 9h5.5L13 3.5zM6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4c0-1.11.89-2 2-2m9 16v-2H6v2zm3-4v-2H6v2z"></path></svg></span> arXiv:2603.10035</a></p>
+<p><a class="md-button" href="https://www.isca-archive.org/interspeech_2026/srirag26_interspeech.html"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13 9h5.5L13 3.5zM6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4c0-1.11.89-2 2-2m9 16v-2H6v2zm3-4v-2H6v2z"></path></svg></span> Interspeech 2026</a>
+<a class="md-button" href="https://arxiv.org/abs/2603.10035">arXiv:2603.10035</a></p>
+<h2 id="dataset">Dataset<a class="headerlink" href="#dataset" title="Permanent link">¶</a></h2>
+<p>If you use the <strong>MIMIC-IV-ED-Ext-TriageSim</strong> dialogues, please also cite the dataset,
+available on <a href="https://physionet.org/content/mimic-iv-ed-ext-triagesim/1.0.0/">PhysioNet</a> under credentialed access:</p>
+<p>Srirag, D., Nguyen, Q. D., Joshi, A., Kanhere, S., and Narasimhan, P. (2026).
+<em>MIMIC-IV-ED-Ext-TriageSim: A Dataset of Simulated Nurse-Patient Emergency Triage Dialogues
+Grounded in MIMIC-IV-ED Visits</em> (version 1.0.0). PhysioNet.
+<a href="https://doi.org/10.13026/2ktg-rn93">https://doi.org/10.13026/2ktg-rn93</a></p>
+<div class="language-bibtex highlight"><pre><span></span><code>@article{PhysioNet-mimic-iv-ed-ext-triagesim-1.0.0,
+  author = {Srirag, Dipankar and Nguyen, Quoc Dung and Joshi, Aditya and Kanhere, Salil and Narasimhan, Padma},
+  title = {{MIMIC-IV-ED-Ext-TriageSim: A Dataset of Simulated Nurse-Patient Emergency Triage Dialogues Grounded in MIMIC-IV-ED Visits}},
+  journal = {{PhysioNet}},
+  year = {2026},
+  month = nov,
+  note = {Version 1.0.0},
+  doi = {10.13026/2ktg-rn93},
+  url = {https://doi.org/10.13026/2ktg-rn93}
+}
+</code></pre></div>
 <h2 id="software">Software<a class="headerlink" href="#software" title="Permanent link">¶</a></h2>
 <p>The repository also ships a <code>CITATION.cff</code> file, so GitHub's <em>Cite this
 repository</em> button produces a correctly formatted software citation.</p>

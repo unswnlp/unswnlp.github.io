@@ -15,7 +15,8 @@ log red flags, and commit to a triage level. The result is paired
 <strong>structured EHR → dialogue</strong> data with a full record of how the decision was
 reached.</p>
 <p><a class="md-button md-button--primary" href="/triagesim/getting-started/installation/">Get started</a>
-<a class="md-button" href="https://github.com/dipankarsrirag/triage-sim">View on GitHub</a></p>
+<a class="md-button" href="https://github.com/dipankarsrirag/triage-sim">View on GitHub</a>
+<a class="md-button" href="https://physionet.org/content/mimic-iv-ed-ext-triagesim/1.0.0/">Dataset on PhysioNet</a></p>
 <hr/>
 <h2 id="why-it-exists">Why it exists<a class="headerlink" href="#why-it-exists" title="Permanent link">¶</a></h2>
 <p>Evaluating speech and language systems in clinical settings is hard: real
@@ -75,6 +76,15 @@ cloning, on CUDA, MPS, or CPU.</p>
 </li>
 </ul>
 </div>
+<hr/>
+<h2 id="dataset">Dataset<a class="headerlink" href="#dataset" title="Permanent link">¶</a></h2>
+<p><strong>MIMIC-IV-ED-Ext-TriageSim</strong> is a dataset of 31,761 simulated nurse-patient
+emergency triage dialogues built with TriageSim, grounded in 4,883 MIMIC-IV-ED visits
+sampled evenly across the five Emergency Severity Index levels. Each dialogue is labelled
+with the visit's recorded ESI level. The training and development sets (22,238 dialogues)
+are available on PhysioNet under credentialed access; the test set is held private.</p>
+<p><a class="md-button" href="https://physionet.org/content/mimic-iv-ed-ext-triagesim/1.0.0/">View on PhysioNet</a>
+<a class="md-button" href="/triagesim/citation/#dataset">Cite the dataset</a></p>
 <hr/>
 <h2 id="install">Install<a class="headerlink" href="#install" title="Permanent link">¶</a></h2>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a href="#__codelineno-0-1" id="__codelineno-0-1" name="__codelineno-0-1"></a>pip<span class="w"> </span>install<span class="w"> </span>triagesim
