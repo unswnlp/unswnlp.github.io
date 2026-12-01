@@ -19,4 +19,5 @@ investigators:
     - "Sally McCarthy"
 deliverables:
     - TriageSim package available on <a href="https://pypi.org/project/triagesim/"> PyPI </a>
+    - MIMIC-IV-ED-Ext-TriageSim dataset (31,761 simulated triage dialogues) available on <a href="https://physionet.org/content/mimic-iv-ed-ext-triagesim/1.0.0/">PhysioNet</a>
 ---

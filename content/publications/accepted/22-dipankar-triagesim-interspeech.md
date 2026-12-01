@@ -31,6 +31,7 @@ underlineAuthors:
 links:
     paper: https://www.isca-archive.org/interspeech_2026/srirag26_interspeech.pdf
     code: https://github.com/dipankarsrirag/triage-sim
+    dataset: https://physionet.org/content/mimic-iv-ed-ext-triagesim/1.0.0/
     pip:   https://pypi.org/project/triagesim/0.1.1/
     docs: /triagesim/
 venue: "Interspeech 2026"      # optional, whatever metadata you like
